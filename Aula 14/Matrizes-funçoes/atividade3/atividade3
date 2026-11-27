@@ -1,0 +1,21 @@
+# Função para calcular a média das notas
+def calcular_media(notas):
+    soma = 0
+    
+    # Percorre a lista e soma as notas
+    for nota in notas:
+        soma += nota
+    
+    # Calcula a média
+    media = soma / len(notas)
+    
+    return media
+
+# Lista de notas
+notas = [8, 7, 9, 6, 10]
+
+# Calculando a média
+media_final = calcular_media(notas)
+
+# Exibindo o resultado
+print("Média da turma:", media_final)
